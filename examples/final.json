@@ -1,0 +1,35 @@
+{
+  "checkpoint": 70,
+  "outcomes": [
+    {
+      "id": 10,
+      "supplier": "harbor",
+      "status": "accepted",
+      "receipt": "H-104",
+      "item": "M6 washers",
+      "quantity": 12
+    },
+    {
+      "id": 31,
+      "supplier": "ridge",
+      "status": "accepted",
+      "receipt": "R-222",
+      "item": "Packing tape",
+      "quantity": 5
+    },
+    {
+      "id": 56,
+      "supplier": "ridge",
+      "status": "rejected",
+      "reason": "invalid quantity"
+    },
+    {
+      "id": 70,
+      "supplier": "harbor",
+      "status": "accepted",
+      "receipt": "H-109",
+      "item": "Gloves",
+      "quantity": 9
+    }
+  ]
+}
